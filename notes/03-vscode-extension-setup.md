@@ -27,6 +27,23 @@
 - **BigQuery gratis** queda como respaldo: para un ejercicio que se trabe en DuckDB, y para conectar dbt Cloud en la Fase 8 (el plan free de Cloud no se conecta a DuckDB local). Límites de la capa gratuita: _sin verificar_.
 - Fecha límite de trial: _no aplica_.
 
+## Core vs Fusion
+| | dbt Core | dbt Fusion |
+|---|---|---|
+| Lenguaje | Python | Rust |
+| Velocidad | Más lento al parsear/compilar proyectos grandes | Mucho más rápido |
+| Análisis del SQL | No lo entiende: lo envía al warehouse y falla ahí | **Análisis estático**: detecta errores de SQL y columnas al compilar |
+| Extensión de VS Code | Sin ella | La extensión depende de Fusion (autocompletado, lineage, errores en el editor) |
+| Adapters | Muchos, estables | Menos, algunos en beta (DuckDB) |
+| Python models / algunas funciones | Soportados | Con huecos (según fuentes, sin verificar en doc oficial) |
+| Licencia | Open source (Apache 2.0) | Distinta; revisar antes de depender de ella |
+
+_Tabla de conocimiento general, no verificada punto por punto contra la doc actual._
+
+**Probado en `course_jaffle_shop/` (2026-12-18):** `debug`, `build` y `show` pasan con **Core 1.11.17** y con **Fusion 2.0.20** usando el mismo `profiles.yml` (DuckDB). Fusion: `~/.local/bin/dbt` o alias `dbtf`; con el venv activo, `dbt` es Core.
+
+**Para el examen:** la study guide es v1.11 (Core). Practicar comandos con Core; Fusion para el curso y la extensión.
+
 ## Trampas del examen
 - Distinguir **dbt Core**, **dbt Fusion Engine** y **dbt platform (Cloud)**: son cosas distintas.
 
