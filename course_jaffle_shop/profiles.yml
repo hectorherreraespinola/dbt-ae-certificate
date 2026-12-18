@@ -1,0 +1,8 @@
+default:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: ../raw.duckdb
+      schema: dbt_dev
+      threads: 4
