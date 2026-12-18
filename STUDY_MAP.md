@@ -48,10 +48,10 @@ Marcá acá lo que vayas completando:
 ---
 
 ## Fase 0 — Setup (`chore/00-setup`)
-- [ ] Python venv + `dbt-core 1.11` + `dbt-duckdb`
+- [x] Python venv + `dbt-core 1.11` + `dbt-duckdb` (Core 1.11.17, dbt-duckdb 1.12.0)
 - [ ] Datos crudos sintéticos en DuckDB (`scripts/generate_raw_data.py`)
-- [ ] `dbt debug` OK
-- [ ] Repo en GitHub (`gh auth login`, `gh repo create`) y primer push
+- [x] `dbt debug` OK (probado con Core y con Fusion en `course_jaffle_shop/`; falta el proyecto `ecommerce_dbt`)
+- [x] Repo en GitHub (`gh auth login`, `gh repo create`) y primer push
 - [ ] Cuenta dbt Cloud (Developer plan) — se conecta en Fase 8 (necesita warehouse en la nube, ver nota allí)
 - [ ] 📖 Leer la study guide oficial completa y anotar dudas aquí
 
