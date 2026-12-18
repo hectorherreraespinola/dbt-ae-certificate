@@ -13,10 +13,11 @@
 - Habilidades que el curso quiere que practiques: **usar la documentación y depurar errores** (enlaza con la Fase 5).
 - Revisar términos y precios de las pruebas gratuitas de las plataformas y **anotar fechas límite**.
 
-## En nuestro proyecto (decisión pendiente)
+## En nuestro proyecto
 - Nuestro plan es **dbt Core 1.11 + dbt-duckdb**. El curso usa **Fusion + Snowflake**, que es otro motor y otra plataforma.
 - **Verificado (2026-12-18, búsqueda web):** la doc oficial tiene una página "Connect DuckDB to Fusion" y el adapter está en **beta**, con funciones de `dbt-duckdb` aún sin soporte. El driver incluido no carga extensiones de DuckDB (httpfs, parquet...); para usarlas hay que instalar el driver con `dbc`. Una página de upgrade no lista DuckDB entre los adapters, así que las fuentes no coinciden: **confirmar en la doc viva**. Un post de DuckDB (sep 2026) dice que el adapter de DuckDB viene integrado en "dbt v2".
 - Aviso: una fuente de feb 2026 lista como no soportados en Fusion los **Python models** y algunos tipos avanzados. Eso afectaría a nuestra práctica de Python models.
+
 ## Decisión (2026-12-18)
 - **No usamos Snowflake** (trial limitado en tiempo, hay que pagar después). El curso permite elegir UNA plataforma; de las otras solo se abren los videos para llegar al 100%.
 - **Usamos DuckDB para todo**: ejercicios del curso y `ecommerce_dbt`. Sin cuentas, sin costo, sin vencimiento.
