@@ -21,7 +21,7 @@ TABLES = [
 ]
 
 CTX = ssl.create_default_context(cafile=certifi.where())
-db_path = sys.argv[1] if len(sys.argv) > 1 else "dev.duckdb"
+db_path = sys.argv[1] if len(sys.argv) > 1 else "raw.duckdb"
 con = duckdb.connect(db_path)
 with tempfile.TemporaryDirectory() as tmp:
     for schema, table, fname in TABLES:
