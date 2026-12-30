@@ -14,5 +14,6 @@
 | 10 | [Modelado de datos](10-modelado-de-datos.md) | Lista del curso + conocimiento general | 9 / 1 | ⚠️ verificar |
 | 11 | [Table vs View](11-table-vs-view.md) | Pruebas en DuckDB + general | 1 | ✅ probado |
 | 12 | [Introducción a YAML](12-yaml.md) | Pruebas en DuckDB + general | 1 / 2 / 3 | ✅ probado |
+| 13 | [Source freshness](13-source-freshness.md) | Pruebas en DuckDB + general | 2 / 7 | ✅ probado |
 
 Nueva nota: copiar `00-template.md` y agregar una fila aquí.
